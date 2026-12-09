@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Rubin Li / Homepage"
 title_separator          : "-"
 name                     : &name "Rubin Li"
-description              : &description "Rubin Li, PhD student at HKUST working on recommender systems and AI for Science, with a focus on proteins."
+description              : &description "Rubin Li, PhD student at HKUST working on recommender systems and AI for Science, with a focus on agents for protein engineering."
 url                      : https://dudylee.github.io
 baseurl                  : #"" # the subpath of your site, e.g. "/blog"
 repository               : "DudyLee/DudyLee.github.io"
@@ -24,7 +24,7 @@ author:
   avatar           : "Personal Pic.png"
   name             : "Rubin Li"
   pronouns         : # example: "she/her"  
-  bio              : "PhD student at HKUST. Recommender systems and AI4Science for proteins."
+  bio              : "PhD student at HKUST. Recommender systems and AI4Science, with a focus on agents for protein engineering."
   location         : "Hong Kong"
   employer         : "HKUST"
   uri              : # URL

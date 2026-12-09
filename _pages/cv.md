@@ -15,7 +15,7 @@ Education
 
 * **PhD student**, [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), September 2025 - Present
   * Advisor: [Prof. Raymond Chi-Wing Wong](https://home.cse.ust.hk/~raywong/).
-  * Research: recommender systems and AI for Science (AI4Science), with a focus on proteins.
+  * Research: recommender systems and AI for Science (AI4Science), with a focus on agents for protein engineering.
 
 * **B.Eng. in Telecommunication Engineering**, School of Electronics and Information Technology, Sun Yat-sen University, 2020-2025
   * **Core Module**: Advanced Mathematics-1, Linear Algebra, Probability and Statistics, Fundamentals of Big Data and

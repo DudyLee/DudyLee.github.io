@@ -8,7 +8,7 @@ redirect_from:
 ---
 I am Rubin Li, a PhD student at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/). I joined [Prof. Raymond Chi-Wing Wong](https://home.cse.ust.hk/~raywong/)'s research group in September 2025.
 
-My research focuses on **recommender systems** and **AI for Science (AI4Science)**, particularly **protein-related research**. Previously, I studied Telecommunication Engineering at [Sun Yat-sen University](https://www.sysu.edu.cn/), where I worked with [Prof. Chang-Dong Wang](https://www.scholat.com/changdongwang.cn).
+My research interests include **recommender systems** and **AI for Science (AI4Science)**, with a focus on **agents for protein engineering**. Previously, I studied Telecommunication Engineering at [Sun Yat-sen University](https://www.sysu.edu.cn/), where I worked with [Prof. Chang-Dong Wang](https://www.scholat.com/changdongwang.cn).
 
 [Online CV]({{ '/cv/' | relative_url }}) · [PDF CV (2024 version)]({{ '/assets/LrbCV.pdf' | relative_url }}) · [Email](mailto:lirubin0108@163.com) · [GitHub](https://github.com/DudyLee)
 
@@ -17,7 +17,7 @@ News
 ======
 *2026.2* &emsp; **CL³M-Rec** is published in the ICDM 2025 proceedings. [Paper](https://doi.org/10.1109/ICDM65498.2025.00106) · [Code](https://github.com/Lewis44zhou/CL-3M-Rec)
 
-*2025.9* &emsp; I started my PhD at HKUST in Prof. Raymond Chi-Wing Wong's group, working on recommender systems and AI4Science for proteins.
+*2025.9* &emsp; I started my PhD at HKUST in Prof. Raymond Chi-Wing Wong's group, working on recommender systems and AI4Science, with a focus on agents for protein engineering.
 
 *2024.9* &emsp; **DHGP** paper is accepted by ICDM'24.  
 
@@ -33,7 +33,7 @@ Education
 
 * **PhD student**, [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), September 2025 - Present
   * Advisor: [Prof. Raymond Chi-Wing Wong](https://home.cse.ust.hk/~raywong/).
-  * Research: recommender systems and AI for Science (AI4Science), with a focus on proteins.
+  * Research: recommender systems and AI for Science (AI4Science), with a focus on agents for protein engineering.
 
 * **B.Eng. in Telecommunication Engineering**, School of Electronics and Information Technology, Sun Yat-sen University, 2020-2025
   * **Core Module**: Advanced Mathematics-1, Linear Algebra, Probability and Statistics, Fundamentals of Big Data and
