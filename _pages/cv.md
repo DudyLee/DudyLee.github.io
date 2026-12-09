@@ -42,7 +42,11 @@ Research Experience
 Publications
 ======
 
-* Conference Paper
+* Conference Papers
+  * **CL³M-Rec: Contrastive Learning Enhanced LLMs for Recommendation**<br>
+  Yu-Xuan Zhou, **Ru-Bin Li**, Zhe Xuan-Yuan, Pei-Yuan Lai, Chang-Dong Wang<br>
+  ICDM 2025, pp. 983–992 (published in 2026)<br>
+  [Paper (DOI)](https://doi.org/10.1109/ICDM65498.2025.00106) / [Code](https://github.com/Lewis44zhou/CL-3M-Rec)
   * **Periodic Prompt on Dynamic Heterogeneous Graph for Next Basket Recommendation**  
   **Ru-Bin Li**, Man-Sheng Chen, Xin-Yu Ding, Chang-Dong Wang, Sihong Xie, Shuangyin Liu, Min Chen, Mohsen Guizani<br>
   ICDM 2024  

@@ -15,6 +15,8 @@ My research focuses on **recommender systems** and **AI for Science (AI4Science)
 
 News
 ======
+*2026.2* &emsp; **CL³M-Rec** is published in the ICDM 2025 proceedings. [Paper](https://doi.org/10.1109/ICDM65498.2025.00106) · [Code](https://github.com/Lewis44zhou/CL-3M-Rec)
+
 *2025.9* &emsp; I started my PhD at HKUST in Prof. Raymond Chi-Wing Wong's group, working on recommender systems and AI4Science for proteins.
 
 *2024.9* &emsp; **DHGP** paper is accepted by ICDM'24.  
@@ -41,7 +43,11 @@ Artificial Intelligence, Computer Programming, Data Structures and Algorithms, S
 Publications
 ------
 
-* Conference Paper
+* Conference Papers
+  * **CL³M-Rec: Contrastive Learning Enhanced LLMs for Recommendation**<br>
+  Yu-Xuan Zhou, **Ru-Bin Li**, Zhe Xuan-Yuan, Pei-Yuan Lai, Chang-Dong Wang<br>
+  ICDM 2025, pp. 983–992 (published in 2026)<br>
+  [Paper (DOI)](https://doi.org/10.1109/ICDM65498.2025.00106) / [Code](https://github.com/Lewis44zhou/CL-3M-Rec)
   * **Periodic Prompt on Dynamic Heterogeneous Graph for Next Basket Recommendation**  
   **Ru-Bin Li**, Man-Sheng Chen, Xin-Yu Ding, Chang-Dong Wang, Sihong Xie, Shuangyin Liu, Min Chen, Mohsen Guizani<br>
   ICDM 2024  
