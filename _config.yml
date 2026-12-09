@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "China"
+locale                   : "en-US"
 title                    : "Rubin Li / Homepage"
 title_separator          : "-"
 name                     : &name "Rubin Li"
-description              : &description "Sun Yat-sen University Major in Telecommunication"
-url                      : https://DudyLee.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Rubin Li, PhD student at HKUST working on recommender systems and AI for Science, with a focus on proteins."
+url                      : https://dudylee.github.io
 baseurl                  : #"" # the subpath of your site, e.g. "/blog"
 repository               : "DudyLee/DudyLee.github.io"
 
@@ -24,9 +24,9 @@ author:
   avatar           : "Personal Pic.png"
   name             : "Rubin Li"
   pronouns         : # example: "she/her"  
-  bio              : "A self-motivated student interested in DS and LLMs"
-  location         : "Guangzhou, Guangdong, China"
-  employer         : "Sun Yat-sen University"
+  bio              : "PhD student at HKUST. Recommender systems and AI4Science for proteins."
+  location         : "Hong Kong"
+  employer         : "HKUST"
   uri              : # URL
   email            : "lirubin0108@163.com" 
 
@@ -43,7 +43,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : #"DudyLee"
+  github           : "DudyLee"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -80,13 +80,13 @@ publication_category:
   # manuscripts:
   #   title: 'Journal Articles'    
   conferences:
-    title: 'Periodic Prompt on Dynamic Heterogeneous Graph for Next Basket Recommendation'
+    title: 'Conference Papers'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
@@ -116,7 +116,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true
   path                   : # blank (default) uses feed.xml
 
 
@@ -154,8 +154,32 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  # Template examples and authoring utilities are not public site content.
+  - _drafts
+  - _posts
+  - _portfolio
+  - _talks
+  - _teaching
+  - files
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - CONTRIBUTING.md
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -212,16 +236,16 @@ kramdown:
 # These settings control the types of collections used by the template
 collections:
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
@@ -301,6 +325,7 @@ plugins:
   - jekyll-gist
   - jekyll-paginate
   - jekyll-sitemap
+  - jekyll-redirect-from
   - jemoji
 
 # Mimic GitHub Pages with --safe
@@ -309,6 +334,7 @@ whitelist:
   - jekyll-gist
   - jekyll-paginate
   - jekyll-sitemap
+  - jekyll-redirect-from
   - jemoji
 
 
@@ -324,7 +350,7 @@ whitelist:
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
-  path: /categories/
+  path: /publications/
 tag_archive:
   type: liquid
   path: /tags/
